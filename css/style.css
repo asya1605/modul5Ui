@@ -1,0 +1,24 @@
+
+
+body{
+    background:#f8f9fa;
+}
+.hero{
+background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("../image/hero.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+padding:140px 0;
+color:white;
+}
+
+/* PRODUCT CARD */
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+

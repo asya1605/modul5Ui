@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pink Beauty</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold text-danger" href="#">Pink Beauty</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#products">Products</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero text-center">
+  <div class="container">
+
+    <h1 class="display-4 fw-light">Pink Make Up Collection</h1>
+
+    <p class="lead text-muted">Glow with confidence</p>
+
+    <button class="btn btn-danger btn-lg mt-3" id="shopBtn">
+      Shop Now
+    </button>
+
+  </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="py-5" id="products">
+
+  <div class="container">
+
+    <h2 class="text-center mb-5">Our Products</h2>
+
+    <div class="row g-4">
+
+      <!-- PRODUCT 1 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm border-0">
+
+          <img src="image/lipstick.jpg" class="card-img-top" alt="Lipstick">
+
+          <div class="card-body">
+
+            <h5 class="card-title">Lipstick</h5>
+
+            <p class="card-text">Soft matte finish.</p>
+
+            <button class="btn btn-outline-danger buyBtn">
+              Buy
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm border-0">
+
+          <img src="image/blush.jpg" class="card-img-top" alt="Blush">
+
+          <div class="card-body">
+
+            <h5 class="card-title">Blush On</h5>
+
+            <p class="card-text">Natural pink glow.</p>
+
+            <button class="btn btn-outline-danger buyBtn">
+              Buy
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm border-0">
+
+          <img src="image/foundation.jpg" class="card-img-top" alt="Foundation">
+
+          <div class="card-body">
+
+            <h5 class="card-title">Foundation</h5>
+
+            <p class="card-text">Flawless coverage.</p>
+
+            <button class="btn btn-outline-danger buyBtn">
+              Buy
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">© 2026 Pink Beauty</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
